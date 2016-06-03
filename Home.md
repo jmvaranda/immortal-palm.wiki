@@ -1,6 +1,6 @@
 # Welcome to the immortal-palm wiki!
 
 **Required elements:**
-* FoundationPress
+* FoundationPress (Refer to https://github.com/olefredrik/FoundationPress for installation)
 * Node.js
-* NPM
+* NPM (npm install - in theme directory)
