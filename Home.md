@@ -1,6 +1,6 @@
-Welcome to the immortal-palm wiki!
+# Welcome to the immortal-palm wiki!
 
-Required:
-FoundationPress
-Node.js
-NPM
+## Required:
+* FoundationPress
+* Node.js
+* NPM
