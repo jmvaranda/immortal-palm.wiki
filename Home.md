@@ -1,6 +1,6 @@
 # Welcome to the immortal-palm wiki!
 
-## Required:
+**Required elements:**
 * FoundationPress
 * Node.js
 * NPM
